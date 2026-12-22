@@ -7,8 +7,13 @@ product design work — UX, UI and design systems, accessibility, research, SEO/
 CRO, branding, UX writing and QA.
 
 They're extracted from **VHS Agentic OS**, a personal "LLM operating system" built
-for day-to-day client work by a UX/UI/Product designer who also ships code. Every
-piece here has been used on real projects, then made generic for public use.
+for day-to-day client work by a UX/UI/Product designer who also ships code. The
+pieces were used on real projects, then made generic for public use. The three
+marked **new** write down a method from client work and are newer as agents, so
+feedback is welcome.
+
+**Start here:** [Workflow vs user flow worksheet](docs/workflows-before-ui.md) ·
+[How to design user flows, step by step](docs/user-flows-step-by-step.md)
 
 ## What's inside
 
@@ -23,6 +28,8 @@ piece here has been used on real projects, then made generic for public use.
 | ui-frontend | [`a11y-designer`](agents/ui-frontend/a11y-designer.md) | Accessibility at the design stage: contrast matrices, focus tokens, motion policy, Figma annotations |
 | ui-frontend | [`web-inspector`](agents/ui-frontend/web-inspector.md) | Reverse-engineers a site: extracts its design system, recreates elements, explains effects |
 | ui-frontend | [`style-curator`](agents/ui-frontend/style-curator.md) | Recommends visual style and grid/layout system from a curated taxonomy; runs trend scans |
+| ux | [`workflow-mapper`](agents/ux/workflow-mapper.md) **new** | Maps the company's workflow, compares it with the user flow, lists conflicts to resolve before UI |
+| ux | [`user-flow-designer`](agents/ux/user-flow-designer.md) **new** | Simple main flows first, edge cases second, checked against legal, company and client forces |
 | ux | [`ux-heuristics-expert`](agents/ux/ux-heuristics-expert.md) | Evaluates flows against UX laws (Hick, Fitts, Jakob, peak-end…) and settles design debates |
 | research | [`deep-researcher`](agents/research/deep-researcher.md) | Sourced, numbered, decision-ready research reports |
 | research | [`research-users`](agents/research/research-users.md) | Interview/usability study design, scripts, synthesis, evidence-based archetypes |
@@ -37,6 +44,7 @@ piece here has been used on real projects, then made generic for public use.
 
 | Skill | What it does |
 |---|---|
+| [`workflows-before-ui`](skills/workflows-before-ui/SKILL.md) **new** | Discovery in order with gates: workflows → conflicts → legal questions → main flows → edge cases |
 | [`design-system-guardian`](skills/design-system-guardian/SKILL.md) | Enforces tokens, reuse, contrast and consistency before/after any visual change |
 | [`site-sweep`](skills/site-sweep/SKILL.md) | Protocol for "change it everywhere" requests: enumerate → apply → grep-verify → report |
 | [`a11y-wcag`](skills/a11y-wcag/SKILL.md) | WCAG 2.2 AA checklist ordered by real-world failure frequency |
@@ -128,6 +136,13 @@ Design principles behind it:
 - **Ask-first.** On material ambiguity, agents stop and ask (or return the
   question to their caller) instead of guessing.
 
+## New: workflows before UI
+
+Map how the company works, resolve the conflicts with the user flow, draw the main
+path, then add the edge cases. No screens until the flows are agreed.
+
+![Workflows before UI in five stages, each with a gate and an owner](docs/images/workflows-before-ui-process.png)
+
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md).
@@ -138,4 +153,6 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Credits
 
-Built by **Vicente Hernaiz** · [vicentehernaiz.tech](https://vicentehernaiz.tech)
+Built by **Vicente Hernaiz** · [vicentehernaiz.tech](https://vicentehernaiz.tech) ·
+[LinkedIn](https://www.linkedin.com/in/vicente-hernaiz-ux) ·
+[Centre Point Global case study](https://vicentehernaiz.tech/projects/centre-point-global)
